@@ -11,9 +11,10 @@ export const createBooking = async (req, res) => {
       endDate,
       totalPrice,
     });
-
+    console.log("Booking------->",booking)
     res.json(booking);
   } catch (err) {
+    console.log("err------>",err)
     res.status(500).json({ message: err.message });
   }
 };
