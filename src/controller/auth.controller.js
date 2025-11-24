@@ -20,7 +20,7 @@ export const register = async (req, res) => {
     console.log("newUser----->",newUser)
     res.json(newUser);
   } catch (err) {
-    console.log("newUser----->",err)
+    console.log("err----->",err)
     res.status(500).json({ message: err.message });
   }
 };
@@ -44,7 +44,7 @@ export const login = async (req, res) => {
     console.log("Login Done----->",token)
     res.json({ token });
   } catch (err) {
-    console.log("newUser----->",err)
+    console.log("err----->",err)
     res.status(500).json({ message: err.message });
   }
 };
